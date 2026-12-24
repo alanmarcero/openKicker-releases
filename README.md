@@ -21,7 +21,7 @@ Recommended: install and keep the plugin updated with [OpenVST Manager](https://
 
 Manual install on Windows x64:
 
-1. Download `openKicker-Windows.zip` from the [latest release](https://github.com/alanmarcero/openKicker-releases/releases/latest) (a legacy `openEDMKick-Windows.zip` archive is also provided for older setups).
+1. Download `openKicker-Windows.zip` from the [latest release](https://github.com/alanmarcero/openKicker-releases/releases/latest).
 2. Extract `openKicker.vst3` into `C:\Program Files\Common Files\VST3\`.
 3. Optionally extract the CLAP (`C:\Program Files\Common Files\CLAP\`) or LV2 (`C:\Program Files\Common Files\LV2\`) bundle, or run the standalone executable directly.
 4. Rescan plugins in your DAW.
