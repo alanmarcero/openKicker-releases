@@ -8,7 +8,7 @@ Tuned kick drum synthesizer plugin with 12 body models, two-stage pitch dive, tr
 
 ## Features
 
-- Tuned kick drum synthesis tracking MIDI pitch and velocity, with Pitch dive, Body & sub, Transient click sources (built-in Beater, Tick, Wood, Snap, or dropped custom short WAV sample), One-shot tail controls, and live 200 ms waveform readout.
+- Tuned kick drum synthesis tracking MIDI pitch and velocity, with Pitch dive, Body & sub, Transient click sources (Beater, Noise, Tick, or Analog), One-shot tail controls, and a live waveform of the whole hit with its length in ms.
 - Twelve body models across six primary voices (`Classic`, `Resonant`, `FM`, `Wave morph`, `Membrane`, `Analog blend`) and six extended voices (`Wavetable`, `Cross FM`, `Coupled head`, `Twin-T`, `Modal drum`, `808/909 mix`), with `Advanced controls` exposing body color, detail, fold, damping, and sub-tail shaping.
 - Hold MIDI notes mode switches to an ADSR synthesizer envelope with Mono mode support for playing pitched basslines or sustained hits without low-end voice stacking.
 - Output section featuring a dual-collar note-snapped 3-band EQ (`+/-12 dB`), Top width, Output gain, Ceiling, lookahead brickwall Limiter (with 0-sample Zero-Latency mode in `Setup`), and peak hold meter.
